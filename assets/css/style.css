@@ -2811,89 +2811,73 @@ Basic Card
 	color: #fff;
 }
 
-/* course */
+/* === Section Tim Kami === */
 
-#course #card-kategori * {
-	box-shadow: unset;
+#course .section-title {
+  position: relative;
+  margin-bottom: 30px;
 }
 
-#course #card-kategori .form input,
-#course #card-kategori .form button {
-	color: #000;
-	font-size: 10pt;
+#course .section-title h2 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  margin-top: -50px;
+  text-align: start;
+  text-transform: capitalize;
 }
 
-#course #card-kategori .search input {
-	border: 2px solid #999;
-	border-right: unset;
+#course .section-title h2::after {
+  content: '';
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  width: 120px;
+  height: 5px;
+  margin-left: 60px;
+  background-color: #ffd200;
+  border-radius: 2px;
+  z-index: -1;
 }
 
-#course #card-kategori .search button {
-	border: 1px solid #ffd200;
-	border-left: unset;
-	color: #000;
-	background-color: #ffd200;
-}
-
-#course #card-kategori .search button:hover {
-	background-color: #ffd000bc;
-	color: #fff;
-}
-
-#course #card-kategori .kategori input {
-	border: 1px solid #ffd200;
-	border-right: unset;
-}
-
-#course #card-kategori .kategori button {
-	border: 1px solid #ffd200;
-	border-left: unset;
-	color: #ffd200;
-}
-
-#course #card-kategori .kategori button:hover {
-	background-color: #ffd200;
-	color: #fff;
-}
-
-#course #card-kategori .list a {
-	color: #1b2e3d !important;
-	font-size: 10pt !important;
-	border: #1a2a36 1px solid;
-	border-radius: 5px;
-	padding: 0.15rem 0.75rem;
-	margin-right: 5px;
-}
-
-#course #card-kategori .list a:hover,
-#course #card-kategori .list a.active {
-	background: #1a2a36 !important;
-	color: #fff !important;
-}
-
-/* ------------------- */
-#course h2 {
-	font-size: 30px;
-  	text-align: left;
-	text-transform: capitalize;
-}
 #course .team-container {
   display: flex;
   align-items: flex-start;
-  gap: 150px;
+  gap: 30px;
   flex-wrap: wrap;
 }
 
 #course .team-image {
-  flex: 0 0 220px;
-  max-width: 220px;
-  text-align: center;
+  flex: 0 0 250px;
+  max-width: 250px;
+  text-align: left;
+  margin-top: -30px;
+  margin-left: -50px;
+  margin-right: 130px;
 }
 
 #course .team-image img {
-  width: 270px;
+  width: 100%;
   height: auto;
   border-radius: 10px;
+}
+
+#course .team-name {
+  font-size: 23px;
+  font-weight: 600;
+  color: #000000;
+  margin-top: 1rem;
+  margin-left: 2rem;
+  margin-bottom: 0;
+  white-space: nowrap;
+}
+
+#course .team-role {
+  font-size: 20px;
+  font-weight: lighter;
+  color: #000000;
+  margin-bottom: 0;
+  margin-left: 2rem;
 }
 
 #course .team-info {
@@ -2902,17 +2886,37 @@ Basic Card
 }
 
 #course .team-info p {
-  font-size: 30px;
-  color: #000000;
-  line-height: 1.1;
-}
-
-#course .team-info small {
-  font-size: 23px;
+  font-size: 22px;
   color: #000;
+  line-height: 1.6;
+  margin-top: 10px;
+  margin-bottom: 0;
+  margin-right: -50px;
 }
 
-/* Responsif untuk layar kecil */
+#course .btn-warning {
+  background-color: #fcd700;
+  border: none;
+  color: #000;
+  border-radius: 6px;
+  padding: 14px 32px;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  margin: 0 auto;
+  margin-top: 20px;
+}
+
+#course .btn-warning:hover {
+  background-color: #e6c200;
+  color: #fff;
+}
+
+
+
+/* === Responsif === */
 @media (max-width: 768px) {
   #course .team-container {
     flex-direction: column;
@@ -2920,7 +2924,109 @@ Basic Card
     text-align: center;
   }
 
+  #course .section-title h2 {
+    text-align: center;
+  }
+
+  #course .section-title .underline {
+    margin: 0 auto;
+  }
+
   #course .team-info {
     padding-top: 1rem;
   }
+
+  #course .team-info p {
+    font-size: 16px;
+  }
+}
+
+/* === Section Infografis === */
+.infografis {
+  background: #fff;
+  padding: 60px 0;
+}
+
+#infografis .section-title h2 {
+  font-weight: bold;
+}
+
+/* === Section Klien === */
+.klien {
+  padding: 60px 0;
+  background: #fff;
+  text-align: center;
+}
+
+.klien-logos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  justify-items: center;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.logo-box img {
+  max-width: 150px;
+  max-height: 150px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+  margin-bottom: 30px;
+}
+
+.logo-box img:hover {
+  transform: scale(1.1);
+}
+
+.testimoni {
+  position: relative;
+  background: url('../img/bg-testimoni.png') center center/cover no-repeat;
+  padding: 100px 20px 60px; /* ada ruang bawah untuk indikator */
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.testimoni .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+.slide-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+}
+
+.carousel-indicators {
+  position: relative;
+  z-index: 2;
+  margin-top: 40px; /* beri jarak yang cukup agar tidak menempel ke text */
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding-bottom: 20px;
+}
+
+.carousel-indicators [data-bs-target] {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: #ffc107;
+  border: none;
+  opacity: 0.5;
+  transition: opacity 0.3s ease;
+}
+
+.carousel-indicators .active {
+  opacity: 1;
 }

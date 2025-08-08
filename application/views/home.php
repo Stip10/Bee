@@ -30,7 +30,8 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
 
   <!-- Template Main CSS File -->
-  <link href="<?php echo base_url() . 'assets/css/style.css' ?>" rel="stylesheet">
+  <link href="<?php echo base_url('assets/css/style.css') . '?v=' . time(); ?>" rel="stylesheet">
+
 
   <!-- ===== Fontawesome CDN Link ===== -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
@@ -63,8 +64,8 @@
     }
 
     .btn-login {
-    background-color: #FFD500;
-    color: black;
+    color: #000000;
+    background-color: #ffd200;
     padding: 10px 20px;
     font-weight: bold;
     border-radius: 6px;
@@ -189,7 +190,7 @@
         <li><a class="nav-link scrollto" href="#service">Tenaga Ahli</a></li>
         <li><a class="nav-link scrollto" href="#portfolio">Artikel</a></li>
       </ul>
-      <a href="<?= base_url('login') ?>" class="btn-login">Login</a>
+      <a href="<?= base_url('login') ?>" class="btn btn-login">Login</a>
     </nav>
   </div>
 </header>
@@ -304,7 +305,7 @@
   <!-- End About US -->
    
   <br>
-  <!--Produk Layanan-->
+  <!--Keahlian-->
   <section id="service">
     <div class="container py-5" data-aos="fade-up">
       <div class="section-title">
@@ -328,7 +329,7 @@
 </div>
     </div>
   </section>
-  <!--End Produk Layanan-->
+  <!--End Keahlian-->
 
   <!-- ======= Legalistas Section ======= -->
   <section id="portfolio" class="portfolio">
@@ -386,49 +387,142 @@
   <!-- Tim Kami Start -->
 <section id="course" class="course">
   <div class="container-xxl py-5">
-    <div class="section-title text-center mb-5">
-      <h2>Tim Kami</h2>
+    <div class="section-title mb-5">
+      <h2 class="text-start">Tim Kami</h2>
     </div>
     <div class="row g-4 justify-content-center">
-      <div class="col-md-8 col-sm-10">
+      <div class="col-md-10">
         <div class="team-container">
           <div class="team-image">
             <img src="assets/img/tim_kami.png" alt="Tim 1">
-            <h5 class="mt-3 mb-1">Ir. M.A. Suhudi, S.T., IPM.</h5>
-            <p class="mb-2">Direktur</p>
+            <h5 class="team-name">Ir. M.A. Suhudi, S.T., IPM.</h5>
+            <p class="team-role">Direktur</p>
           </div>
           <div class="team-info">
-            <p class="mb-0">
-              <small class="text-muted">
-                Salah satu nilai yang paling penting dari PT Baracipta Esa Engineering adalah menyediakan pelayanan bidang enjinering yang berbasis inovasi dan kreativitas. Kami percaya bahwa hal ini tidak hanya sekedar bisnis yang menyediakan produk yang baik, tetapi menciptakan konsep lingkungan yang sehat, berkelanjutan dan memiliki nilai tambah bagi pengguna adalah suatu hal yang tidak kalah penting.
-              </small>
+            <p>
+              Salah satu nilai yang paling penting dari PT Baracipta Esa Engineering adalah menyediakan pelayanan bidang enjinering yang berbasis inovasi dan kreativitas. Kami percaya bahwa hal ini tidak hanya sekedar bisnis yang menyediakan produk yang baik, tetapi menciptakan konsep lingkungan yang sehat, berkelanjutan dan memiliki nilai tambah bagi pengguna adalah suatu hal yang tidak kalah penting.
             </p>
-            <div class="text-center mt-5">
-      <a href="<?php echo base_url() . 'learning'; ?>" class="btn btn-warning px-4 py-2 rounded-pill fw-bold text-dark">
-        Tim Lainnya
-      </a>
-    </div>
+            <div class="mt-4 d-flex justify-content-center">
+              <a href="<?php echo base_url() . 'learning'; ?>" class="btn btn-warning text-dark">Tim Lainnya</a>
+            </div>
           </div>
         </div>
       </div>
     </div>
   </div>
 </section>
-  <!-- Tim Kami End -->
+  <!-- End Tim Kami Section -->
 
-<section id="contact" class="contact">
-    <div class="container" data-aos="fade-up">
-      <div class="section-title">
-        <h2>INFO GRAFIS PORTFOLIO</h2>
+  <!-- INFO GRAFIS PORTFOLIO Section -->
+<section id="infografis" class="infografis">
+  <div class="container" data-aos="fade-up">
+    <div class="section-title text-center">
+      <h2>INFO GRAFIS PORTFOLIO</h2>
+      <div class="line"></div>
+    </div>
+    <div class="row justify-content-center align-items-center mt-4">
+          <div class="col-md-6 text-center mb-4">
+        <img src="<?php echo base_url('assets/img/infografis2.png'); ?>" alt="Infografis 2" class="img-fluid" style="max-width: 100%; height: auto;">
+          </div>
+      <div class="col-md-6 text-center mb-4">
+        <img src="<?php echo base_url('assets/img/infografis1.png'); ?>" alt="Infografis 1" class="img-fluid" style="max-width: 100%; height: auto;">
       </div>
+    </div>
+    <div class="text-center mt-4">
+      <a href="#" class="btn btn-warning btn-lg fw-bold px-4 py-2">Detail Portfolio</a>
+    </div>
   </div>
-  </section><!-- End Contact Section -->
+</section>
+  <!-- End INFO GRAFIS PORTFOLIO Section -->
+
+  <!-- Klien Section -->
+<section id="klien" class="klien">
+  <div class="container" data-aos="fade-up">
+    <div class="section-title">
+      <h2>KLIEN KAMI</h2>
+    </div>
+    <div class="row klien-logos">
+      <div class="logo-box"><img src="assets/img/klien1.png" alt="Klien 1"></div>
+      <div class="logo-box"><img src="assets/img/klien2.png" alt="Klien 2"></div>
+      <div class="logo-box"><img src="assets/img/klien3.png" alt="Klien 3"></div>
+      <div class="logo-box"><img src="assets/img/klien4.png" alt="Klien 4"></div>
+      <div class="logo-box"><img src="assets/img/klien5.png" alt="Klien 5"></div>
+      <div class="logo-box"><img src="assets/img/klien6.png" alt="Klien 6"></div>
+      <div class="logo-box"><img src="assets/img/klien7.png" alt="Klien 7"></div>
+      <div class="logo-box"><img src="assets/img/klien8.jpg" alt="Klien 8"></div>
+    </div>
+  </div>
+</section>
+<!-- End Klien Section -->
+
+<section id="testimoni" class="testimoni text-white text-center">
+  <div class="overlay"></div>
+
+  <div id="carouselTestimoni" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <div class="slide-content">
+          <h2 class="fw-bold">Joko Tingkir</h2>
+          <p class="mb-3 fs-5">Kontraktor</p>
+          <p class="lead fw-normal px-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent congue blandit commodo sit eleifend quis feugiat. Ligula 
+            nec elit, netus congue laoreet convallis montes. Orci, quisque odio co amet. Enim tempor id enim, malesuada. Et, diam orci, 
+            sem felis placerat ut in imperdiet quam.  Suscipit egestas convallis morbi nec urna ut leo aliquet</p>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item">
+        <div class="slide-content">
+          <h2 class="fw-bold">Siti Aminah</h2>
+          <p class="mb-3 fs-5">Arsitek</p>
+          <p class="lead fw-normal px-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent congue blandit commodo sit eleifend quis feugiat. Ligula 
+            nec elit, netus congue laoreet convallis montes. Orci, quisque odio co amet. Enim tempor id enim, malesuada. Et, diam orci, 
+            sem felis placerat ut in imperdiet quam.  Suscipit egestas convallis morbi nec urna ut leo aliquet</p>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-item">
+        <div class="slide-content">
+          <h2 class="fw-bold">Budi Santoso</h2>
+          <p class="mb-3 fs-5">Pengembang Properti</p>
+          <p class="lead fw-normal px-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent congue blandit commodo sit eleifend quis feugiat. Ligula 
+            nec elit, netus congue laoreet convallis montes. Orci, quisque odio co amet. Enim tempor id enim, malesuada. Et, diam orci, 
+            sem felis placerat ut in imperdiet quam.  Suscipit egestas convallis morbi nec urna ut leo aliquet</p>
+        </div>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="carousel-item">
+        <div class="slide-content">
+          <h2 class="fw-bold">Rina Kurniawati</h2>
+          <p class="mb-3 fs-5">Pemilik Rumah</p>
+          <p class="lead fw-normal px-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent congue blandit commodo sit eleifend quis feugiat. Ligula 
+            nec elit, netus congue laoreet convallis montes. Orci, quisque odio co amet. Enim tempor id enim, malesuada. Et, diam orci, 
+            sem felis placerat ut in imperdiet quam.  Suscipit egestas convallis morbi nec urna ut leo aliquet</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Indicator Bullets -->
+    <div class="carousel-indicators mt-4">
+      <button type="button" data-bs-target="#carouselTestimoni" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselTestimoni" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselTestimoni" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      <button type="button" data-bs-target="#carouselTestimoni" data-bs-slide-to="3" aria-label="Slide 4"></button>
+    </div>
+  </div>
+</section>
+
+
+
 
   <!-- ======= Contact Section ======= -->
   <section id="contact" class="contact">
     <div class="container" data-aos="fade-up">
       <div class="section-title">
-        <h2>KLIEN KAMI</h2>
+        <h2>HUBUNGI KAMI  </h2>
       </div>
       <div class="row" data-aos="fade-up" data-aos-delay="100">
         <div class="col-lg-4">
@@ -494,7 +588,8 @@
         </div>
       </div>
     </div>
-  </section><!-- End Contact Section -->
+  </section>
+  <!-- End Contact Section -->
 
   <?php $this->load->view('footer'); ?>
 
