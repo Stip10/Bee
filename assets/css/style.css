@@ -136,7 +136,7 @@ a:hover {
 }
 
 #header .logo img {
-	max-height: 50px;
+	max-height: 60px;
 }
 
 .scrolled-offset {
@@ -1949,118 +1949,83 @@ section {
 /*--------------------------------------------------------------
 # Contact
 --------------------------------------------------------------*/
+
 .contact .info-box {
-	color: #444444;
-	text-align: center;
-	box-shadow: 0 0 30px rgba(214, 215, 216, 0.3);
-	padding: 20px 0 30px 0;
+  color: #444444;
+  text-align: center;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.3);
+  padding: 20px 0 30px 0;
+  border-radius: 0;
+  background: #fff;
+  
 }
 
 .contact .info-box i {
-	font-size: 32px;
-	color: #26292a;
-	border-radius: 50%;
-	padding: 8px;
+  font-size: 32px;
+  color: #26292a;
+  padding: 8px;
 }
 
 .contact .info-box h3 {
-	font-size: 20px;
-	color: #777777;
-	font-weight: 700;
-	margin: 10px 0;
+  font-size: 20px;
+  color: #777777;
+  font-weight: 700;
+  margin: 10px 0;
 }
 
 .contact .info-box p {
-	padding: 0;
-	line-height: 24px;
-	font-size: 12px;
-	margin-bottom: 0;
+  padding: 0;
+  line-height: 20px;
+  font-size: 12px;
+  margin-bottom: 0;
 }
 
 .contact .php-mailer-info {
-	box-shadow: 0 0 30px rgba(214, 215, 216, 0.4);
-	padding: 30px;
-}
-
-.contact .php-mailer-info .error-message {
-	display: none;
-	color: #fff;
-	background: #ed3c0d;
-	text-align: left;
-	padding: 15px;
-	font-weight: 600;
-}
-
-.contact .php-mailer-info.error-message br + br {
-	margin-top: 25px;
-}
-
-.contact .php-mailer-info .sent-message {
-	display: none;
-	color: #fff;
-	background: #18d26e;
-	text-align: center;
-	padding: 15px;
-	font-weight: 600;
-}
-
-.contact .php-mailer-info .loading {
-	display: none;
-	background: #fff;
-	text-align: center;
-	padding: 15px;
-}
-
-.contact .php-mailer-info .loading:before {
-	content: "";
-	display: inline-block;
-	border-radius: 50%;
-	width: 24px;
-	height: 24px;
-	margin: 0 10px -6px 0;
-	border: 3px solid #18d26e;
-	border-top-color: #eee;
-	-webkit-animation: animate-loading 1s linear infinite;
-	animation: animate-loading 1s linear infinite;
+  background: #fff;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.3);
+  padding: 30px;
+  border-radius: 0;
 }
 
 .contact .php-mailer-info .form-group {
-	margin-bottom: 20px;
+  margin-bottom: 20px;
 }
 
 .contact .php-mailer-info input,
 .contact .php-mailer-info textarea {
-	border-radius: 0;
-	box-shadow: none;
-	font-size: 14px;
+  border-radius: 0;
+  box-shadow: none;
+  font-size: 14px;
+  border: 1px solid #ccc;
 }
 
 .contact .php-mailer-info input:focus,
 .contact .php-mailer-info textarea:focus {
-	border-color: #262f3c;
+  border-color: #262f3c;
 }
 
 .contact .php-mailer-info input {
-	padding: 10px 15px;
+  padding: 10px 15px;
 }
 
 .contact .php-mailer-info textarea {
-	padding: 12px 15px;
+  padding: 12px 15px;
 }
 
 .contact .php-mailer-info button[type="submit"] {
-	background: #ffd200;
-	border: 0;
-	padding: 10px 30px;
-	color: #000;
-	transition: 0.4s;
-	border-radius: 4px;
+  background: #ffd200;
+  border: 0;
+  padding: 10px 30px;
+  color: #000;
+  transition: 0.4s;
+  border-radius: 4px;
 }
 
 .contact .php-mailer-info button[type="submit"]:hover {
-	background: #262f3c;
-	color: #fff;
+  background: #262f3c;
+  color: #fff;
 }
+
 @-webkit-keyframes animate-loading {
 	0% {
 		transform: rotate(0deg);
@@ -2085,133 +2050,102 @@ section {
 # Footer
 --------------------------------------------------------------*/
 #footer {
-	background: #26292a;
-	padding: 0 0 5px 0;
-	color: #fff;
-	font-size: 14px;
-}
-
-#footer .footer-top .footer-contact h3 span {
-	color: #fff;
-}
-
-#footer .footer-top .footer-contact p {
-	font-size: 14px;
-	line-height: 24px;
-	margin-bottom: 0;
-	font-family: "Roboto", sans-serif;
-	color: #fff;
-}
-
-#footer .footer-top h4 {
-	font-size: 16px;
-	font-weight: bold;
-	color: #fff;
-	position: relative;
-	padding-bottom: 12px;
-}
-
-#footer .footer-top .footer-links {
-	margin-bottom: 30px;
-}
-
-#footer .footer-top .footer-links ul {
-	list-style: none;
-	padding: 0;
-	margin: 0;
-}
-
-#footer .footer-top .footer-links ul i {
-	padding-right: 2px;
-	color: #fff;
-	font-size: 18px;
-	line-height: 1;
-}
-
-#footer .footer-top .footer-links ul li {
-	padding: 10px 0;
-	display: flex;
-	align-items: center;
-}
-
-#footer .footer-top .footer-links ul li:first-child {
-	padding-top: 0;
-}
-
-#footer .footer-top .footer-links ul a {
-	color: #fff;
-	transition: 0.3s;
-	display: inline-block;
-	line-height: 1;
-}
-
-#footer .footer-top .footer-links ul a:hover {
-	text-decoration: none;
-	color: #fcd404;
-}
-
-#footer .footer-top .social-links a {
-	font-size: 18px;
-	display: inline-block;
-	background: #ffc107;
-	color: #444;
-	line-height: 1;
-	padding: 8px 0;
-	margin-right: 4px;
-	border-radius: 4px;
-	text-align: center;
-	width: 36px;
-	height: 36px;
-	transition: 0.3s;
-}
-
-#footer .footer-top .social-links a:hover {
-	background: #fcdc7c;
-	color: #444;
-	text-decoration: none;
-}
-
-#footer .copyright {
-	text-align: center;
-	float: center;
-	padding-bottom: 0;
-}
-
-#footer .credits {
-	float: right;
-	text-align: center;
-	font-size: 13px;
-	color: #fff;
+  background: #26292a;
+  color: #fff;
+  font-size: 16px;
+  margin-top: 30px;
 }
 
 #footer .footer-top {
-	padding: 60px 0 30px 0;
-	background: #444;
+  padding: 40px 0 20px;
+  background: #3f3f3f;
 }
 
 #footer .footer-top .footer-contact {
-	margin-bottom: 30px;
+  margin-bottom: 30px;
 }
 
 #footer .footer-top .footer-contact h3 {
-	font-size: 24px;
-	margin: 0 0 15px 0;
-	padding: 2px 0 2px 0;
-	line-height: 1;
-	font-weight: 700;
+  font-size: 24px;
+  margin-bottom: 15px;
+  font-weight: 700;
+  color: #fff;
 }
 
-#footer .footer-top .footer-links {
-	margin-bottom: 30px;
+#footer .footer-top .footer-contact p {
+  font-size: 14px;
+  line-height: 24px;
+  margin-bottom: 0;
+  font-family: "Roboto", sans-serif;
+}
+
+#footer .footer-top h4 {
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  padding-bottom: 12px;
+}
+
+#footer .footer-top .footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#footer .footer-top .footer-links ul li {
+  padding: 6px 0;
+}
+
+#footer .footer-top .footer-links ul li a {
+  color: #fff;
+  transition: 0.3s;
+}
+
+#footer .footer-top .footer-links ul li a:hover {
+  color: #fcd404;
+  text-decoration: none;
+}
+
+#footer .footer-top .social-links a {
+  font-size: 18px;
+  display: inline-block;
+  background: #ffc107;
+  color: #000;
+  line-height: 36px;
+  width: 36px;
+  height: 36px;
+  text-align: center;
+  margin-right: 4px;
+  transition: 0.3s;
+  border-radius: 0;
+}
+
+#footer .footer-top .social-links a:hover {
+  background: #fcdc7c;
+  color: #000;
+}
+
+#footer .copyright {
+  text-align: center;
+  padding: 10px 0;
+  background: #2e2e2e;
+  font-size: 13px;
+}
+
+#footer .credits {
+  text-align: center;
+  font-size: 13px;
+  color: #fff;
 }
 
 @media (max-width: 768px) {
-	#footer .copyright,
-	#footer .credits {
-		float: none;
-		text-align: center;
-		padding: 2px 0;
-	}
+  #footer .footer-top .footer-contact,
+  #footer .footer-top .footer-links {
+    text-align: center;
+  }
+  #footer .social-links {
+    margin-top: 15px;
+  }
 }
 
 /*--------------------------------------------------------------
@@ -2949,6 +2883,7 @@ Basic Card
 
 #infografis .section-title h2 {
   font-weight: bold;
+  margin-top: -30px;
 }
 
 /* === Section Klien === */
@@ -3029,4 +2964,40 @@ Basic Card
 
 .carousel-indicators .active {
   opacity: 1;
+}
+
+.artikel .card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.artikel .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+#faq {
+  background-color: #FFD500;
+}
+
+#faq .accordion-item {
+  background-color: transparent !important;
+  border: none;
+  border-bottom: 2px solid #000;
+}
+
+#faq .accordion-button {
+  background-color: transparent !important;
+  color: #000 !important;
+  font-size: 1.6rem;
+  box-shadow: none !important;
+  padding-left: 0;
+}
+
+#faq .accordion-body {
+  background-color: transparent !important;
+  color: #000;
+  padding-left: 0;
+}
+
+#faq .accordion-button::after {
+  filter: invert(0);
 }

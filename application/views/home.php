@@ -64,7 +64,7 @@
     }
 
     .btn-login {
-    color: #000000;
+    color: #000000 !important;
     background-color: #ffd200;
     padding: 10px 20px;
     font-weight: bold;
@@ -186,9 +186,9 @@
     <nav id="navbar" class="navbar">
       <ul>
         <li><a class="nav-link scrollto active" href="#hero">Beranda</a></li>
-        <li><a class="nav-link scrollto" href="#whychooseus">Portfolio</a></li>
-        <li><a class="nav-link scrollto" href="#service">Tenaga Ahli</a></li>
-        <li><a class="nav-link scrollto" href="#portfolio">Artikel</a></li>
+        <li><a class="nav-link scrollto" href="#infografis">Portfolio</a></li>
+        <li><a class="nav-link scrollto" href="#testimoni ">Tenaga Ahli</a></li>
+        <li><a class="nav-link scrollto" href="#artikel">Artikel</a></li>
       </ul>
       <a href="<?= base_url('login') ?>" class="btn btn-login">Login</a>
     </nav>
@@ -455,12 +455,11 @@
 </section>
 <!-- End Klien Section -->
 
+<!-- ======= Testimoni Section ======= -->
 <section id="testimoni" class="testimoni text-white text-center">
   <div class="overlay"></div>
-
   <div id="carouselTestimoni" class="carousel slide" data-bs-ride="carousel">
     <div class="carousel-inner">
-      <!-- Slide 1 -->
       <div class="carousel-item active">
         <div class="slide-content">
           <h2 class="fw-bold">Joko Tingkir</h2>
@@ -470,8 +469,6 @@
             sem felis placerat ut in imperdiet quam.  Suscipit egestas convallis morbi nec urna ut leo aliquet</p>
         </div>
       </div>
-
-      <!-- Slide 2 -->
       <div class="carousel-item">
         <div class="slide-content">
           <h2 class="fw-bold">Siti Aminah</h2>
@@ -481,8 +478,6 @@
             sem felis placerat ut in imperdiet quam.  Suscipit egestas convallis morbi nec urna ut leo aliquet</p>
         </div>
       </div>
-
-      <!-- Slide 3 -->
       <div class="carousel-item">
         <div class="slide-content">
           <h2 class="fw-bold">Budi Santoso</h2>
@@ -492,8 +487,6 @@
             sem felis placerat ut in imperdiet quam.  Suscipit egestas convallis morbi nec urna ut leo aliquet</p>
         </div>
       </div>
-
-      <!-- Slide 4 -->
       <div class="carousel-item">
         <div class="slide-content">
           <h2 class="fw-bold">Rina Kurniawati</h2>
@@ -504,8 +497,6 @@
         </div>
       </div>
     </div>
-
-    <!-- Indicator Bullets -->
     <div class="carousel-indicators mt-4">
       <button type="button" data-bs-target="#carouselTestimoni" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
       <button type="button" data-bs-target="#carouselTestimoni" data-bs-slide-to="1" aria-label="Slide 2"></button>
@@ -514,8 +505,74 @@
     </div>
   </div>
 </section>
+<!-- End Testimoni Section -->
 
+<section id="artikel" class="artikel py-5">
+  <div class="container">
+    <!-- Judul -->
+    <h2 class="text-center fw-bold">ARTIKEL</h2>
+    <div style="width: 60px; height: 4px; background: #FFD500; margin: 10px auto 40px; border-radius: 2px;"></div>
+    
+    <!-- Daftar Artikel -->
+    <div class="row g-4">
+      <?php foreach ($artikel as $row): ?>
+        <div class="col-md-4">
+          <div class="card shadow-sm border-0 h-100" style="border-radius: 12px; overflow: hidden;">
+            <img src="<?= $row['gambar'] ?>" class="card-img-top" alt="<?= $row['judul'] ?>" style="height: 220px; object-fit: cover;">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-2">
+                <span class="badge rounded-pill text-white me-2" style="background-color:#333; font-weight:600; font-size:12px;">
+                  <?= $row['kategori'] ?>
+                </span>
+                <small class="text-muted"><?= $row['waktu'] ?></small>
+              </div>
+              <h5 class="fw-bold"><?= $row['judul'] ?></h5>
+              <p class="text-muted" style="font-size:14px;"><?= $row['deskripsi'] ?></p>
+            </div>
+          </div>
+        </div>
+      <?php endforeach; ?>
+    </div>
 
+  <div class="d-flex justify-content-center mt-4">
+      <span style="width:15px; height:15px; background:#FFD500; border-radius:50%; display:inline-block; margin:0 5px;"></span>
+      <span style="width:15px; height:15px; background:#ccc; border-radius:50%; display:inline-block; margin:0 5px;"></span>
+      <span style="width:15px; height:15px; background:#ccc; border-radius:50%; display:inline-block; margin:0 5px;"></span>
+  </div>
+  </div>
+</section>
+
+<!-- ======= FAQ Section ======= -->
+<section id="faq" class="faq py-5" style="background-color: #FFD500;">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-5">FREQUENTLY ASKED QUESTION</h2>
+
+    <div class="accordion" id="faqAccordion">
+      <?php $i = 1; foreach ($tbl_faq as $faq): ?>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="heading<?= $i ?>">
+            <button class="accordion-button collapsed fw-bold" type="button" 
+              data-bs-toggle="collapse" 
+              data-bs-target="#collapse<?= $i ?>" 
+              aria-expanded="false" 
+              aria-controls="collapse<?= $i ?>">
+              <?= isset($faq['pertanyaan']) ? $faq['pertanyaan'] : (isset($faq['judul']) ? $faq['judul'] : '') ?>
+            </button>
+          </h2>
+          <div id="collapse<?= $i ?>" 
+               class="accordion-collapse collapse" 
+               aria-labelledby="heading<?= $i ?>" 
+               data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              <?= isset($faq['jawaban']) ? $faq['jawaban'] : (isset($faq['deskripsi']) ? $faq['deskripsi'] : '') ?>
+            </div>
+          </div>
+        </div>
+      <?php $i++; endforeach; ?>
+    </div>
+  </div>
+</section>
+<!-- End FAQ Section -->
 
 
   <!-- ======= Contact Section ======= -->
